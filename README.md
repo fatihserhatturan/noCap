@@ -270,7 +270,7 @@ cd frontend && npm run typecheck && npm run build
 Bug reports, ideas and pull requests are welcome.
 
 - Found a problem or have an idea? Open an [issue](https://github.com/fatihserhatturan/noCap/issues), or start a thread in [Discussions](https://github.com/fatihserhatturan/noCap/discussions).
-- Want to write code? Issues labelled [`good first issue`](https://github.com/fatihserhatturan/noCap/labels/good%20first%20issue) are a good place to start. See [Development](#development) to run it locally, and `CODE_QUALITY.md` for the house rules.
+- Want to write code? Issues labelled [`good first issue`](https://github.com/fatihserhatturan/noCap/labels/good%20first%20issue) are a good place to start. See [Development](#development) to run it locally, and [CONTRIBUTING.md](CONTRIBUTING.md) for setup, checks and how to contribute. See `CODE_QUALITY.md` for the house rules.
 
 ## Roadmap
 
